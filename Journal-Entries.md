@@ -1,0 +1,1 @@
+Here I will be keeping track of my journal entries. 
