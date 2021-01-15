@@ -13,4 +13,4 @@ Welcome to my wiki! My name is Areej and I'm in my 4th year majoring in Bioinfor
 
 
 
-{{CC-BY}}
+       {{CC-BY}}
