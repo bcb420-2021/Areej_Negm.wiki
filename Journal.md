@@ -1,7 +1,6 @@
-Here I will be keeping track of my work. 
 
-# Journal Entry #1
+## Journal Entry #1 - Initial Setup
 
-# Journal Entry #2
+## Journal Entry #2 - Course Prep & Refresher
 
-# Journal Entry #3
+## Journal Entry #3 - Bioinformatics basics
