@@ -28,11 +28,32 @@ Visit the following sites and read carefully
 
 
 
+## Journal Entry #3 Expression Analysis
+• Microarray and RNAseq methods to estimate mRNA expression levels in the cell.<br>
+• Microarray experiments have largely been replaced by RNASeq <br>
+    • quantification of transcribed mRNA by high-throughput sequencing and mapping reads to genes.<br>
+• After sequencing samples and controls of fragmented mRNA, reads are then aligned to the reference genome. <br>
+• However, in order to convert reads to counts, we need to determine the nature of the experiment. (TopHat, STAR, HISTAT)<br>
+• The first step is to align them to the genome and identify the gene from which they came from. <br>
+• Aligned reads are stored in SAM (or BAM) files, which contain annotations such as chromosome name, start, and end.<br>
+• After alignment, reads are converted to counts in FPKM or RPKM - which account for library normalization
 
-## Journal Entry #3 - R Basics
+## Journal Entry #4 NCBI GEO Gene Expression database
+• The transcriptome is the set of a cell's mRNA molecules that originated from the genome -mostly <br>
+• RNA that is transcribed from the genome is not yet fit for translation but must be processed.
 
-## Journal Entry #4 - Bioinformatics basics
+## Journal Entry #5 Discovering Differentially Expressed Genes
+### Differential Expression
+- "A gene is differentially expressed if an observed difference or change in read counts or expression levels between two experimental conditions is statistically significant. To identify differentially expressed genes between two conditions, it is important to find the statistical distributional property of the data to approximate the nature of differential genes" [PMID: 26949988](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4827276/) <br>
+• Heatmaps identifies the individual genes and show how they are up-and down-regulated in the individual experiments of the data set.
 
+## Journal Entry #6 GEO2R
+
+### Task: Analyze data set with GEO2R<br>
+- From youtube video: Tutorial on analyzing microarray data to retrieve a list of differentially expressed genes <br>
+- Define groups: T0, T1, T2, ... T5. <br>
+- Value distribution button: Calculates the distributions of the expression values for each sample and displays the data as a box plot.
+- Look for differentially expressed genes
 
 
 
