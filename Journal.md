@@ -53,7 +53,8 @@ Visit the following sites and read carefully
 - From youtube video: Tutorial on analyzing microarray data to retrieve a list of differentially expressed genes <br>
 - Define groups: T0, T1, T2, ... T5. <br>
 - Value distribution button: Calculates the distributions of the expression values for each sample and displays the data as a box plot.
-- Look for differentially expressed genes
+- Look for differentially expressed genes <br>
+- "Significant differential expression is mathematically determined for genes that have **low variance within groups and large differences between groups**"
 
 
 
