@@ -8,7 +8,8 @@ Hello, my name is Areej and I'm in my 4th year majoring in Bioinformatics :) <br
 [Homework 3](https://github.com/bcb420-2021/Areej_Negm/wiki/Homework-3) <br>
 
 ## Assignments
-[Assigment #1](https://github.com/bcb420-2021/Areej_Negm/wiki/Assignment-%231) <br>
+[Assigment #1](https://github.com/bcb420-2021/Areej_Negm/wiki/Assignment-%231-Data-set-selection-&-Initial-Processing) <br>
+[Assignment #2](https://github.com/bcb420-2021/Areej_Negm/wiki/Assignment-%232-Differential-Gene-expression-&-Preliminary-ORA)
 
 ## Insights
 [Insights!](https://github.com/bcb420-2021/Areej_Negm/wiki/Insights!)
