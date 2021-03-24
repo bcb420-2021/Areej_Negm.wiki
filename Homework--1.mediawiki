@@ -1,10 +1,33 @@
-# Find an annotation data set (excluding GO and Reactome which I have outlined below as an example) for human genes - any data set that adds functional, process, location, disease status ... to a set of genes.
-# '''Record  this annotation source in your journal and add it to the list of annotation sources below.'''
-# Find out the following information:
+Find an annotation data set (excluding GO and Reactome which I have outlined below as an example) for human genes - any data set that adds functional, process, location, disease status ... to a set of genes.
+* The annotation data set I have chosen is PANTHER which is an acronym for: protein analysis through evolutionary relationships.
 
-#* What sort of data is it? What sort of information does it offer us?
-#* When and where was it published? Was it published?
-#* Is this annotation set updated regularly or is it a static source?
-#* Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
-#* How is the data formatted and released? Does it exist in some sort of standard file format?
-#*  What identifiers are associated with these annotations?
+
+Find out the following information: <br>
+<br>
+What sort of data is it? What sort of information does it offer us?
+* This dataset discovers protein families and subfamilies, molecular function, pathways, biological processes, and cellular components.
+* The services PANTHER offers can be grouped into 3 categories: Utilities, Data Mapping and Phylogenetic Tree services
+
+When and where was it published? Was it published?
+* It was first released publicly in 2003
+
+Is this annotation set updated regularly or is it a static source?
+* The annotation set is updated regularly, with the latest version 16.0 released in April 2020
+Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
+* [http://www.pantherdb.org/ PANTHER link]
+* [ ftp://ftp.pantherdb.org/ ftp site]
+How is the data formatted and released? Does it exist in some sort of standard file format?
+* Panther pathways can be downloaded using these file formats: Systems Biology Markup Language (SBML), Systems Biology Graphical Notation (SBGN - ML) or BioPAX
+What identifiers are associated with these annotations?
+* PANTHER is associated with Gene Ontology Reference Genome Project
+* Gene IDs from Ensembl
+* protein IDs from Uniprot
+* GO; cellular components, biological process, and molecular function
+
+== Citations ==
+* https://en.wikipedia.org/wiki/PANTHER
+* http://pantherdb.org/
+PANTHER: A Library of Protein Families and Subfamilies Indexed by Function
+Paul D. Thomas, Michael J. Campbell, Anish Kejariwal, Huaiyu Mi, Brian Karlak <br>
+Robin Daverman, Karen Diemer, Anushya Muruganujan, and Apurva Narechania<br>
+Genome Res. September 2003 13: 2129-2141; doi:10.1101/gr.772403
