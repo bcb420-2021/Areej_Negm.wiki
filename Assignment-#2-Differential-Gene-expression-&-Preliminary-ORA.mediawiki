@@ -1,3 +1,5 @@
+Link to [https://github.com/bcb420-2021/Areej_Negm/blob/main/a2_areej.html Assignment 2]
+
 ==  Differential Gene Expression ==
 Conduct differential expression analysis with your normalized expression set from Assignment #1. 
 Define your model design to be used to calculate differential expression - revisit your MDS plot from Assignment #1 to demonstrate your choice of factors in your model.
