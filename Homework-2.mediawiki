@@ -4,11 +4,29 @@ Use this list of genes:[https://github.com/bcb420-2020/Student_Wiki/blob/master/
 
 '''Answer the questions below:'''
 
-#What is the top term returned in each data source?
-#How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)
-#How many genes from our query are found in the above genesets?
-#Change g:profiler settings so that you limit the size of the returned genesets.  Make sure the returned genesets are between 5 and 200 genes in size.  Did that change the results?
-#Which of the 4 ovarian cancer expression subtypes do you think this list represents?
-#Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967).  Is it found annotated in any of the pathways returned by g:profiler for our query?  What terms is it associated with in g:profiler?
+1. What is the top term returned in each data source? <br>
+* For GO: Biological process- The top results are immune response and immune system pathway results.
+* Reactome: Immune System, Adaptive Immune system and Innate immune systems
+* Wiki Pathways: TYROBP Causal Network, Allograft Rejection, and Microglia Pathogen Phagocytosis Pathway
 
-'''Don't forget to update your journal with your results.'''
+2. How many genes are in each of the above genesets returned? <br>
+* GO: Biological process- for immune response there are 2311 genes, and for immune system pathway there are 3278 genes
+* Reactome: Immune System has 2139, Adaptive Immune system has 800 and Innate immune system has 1073
+* Wiki Pathways: TYROBP Causal Network has 63,  Allograft Rejection has 88 and Microglia Pathogen Phagocytosis has just 40
+
+3. How many genes from our query are found in the above genesets? <br>
+* GO: Biological process- for immune response there are 426 genes as well as for the immune system pathway
+* Reactome: Immune System has 330, as well as Adaptive Immune system, and Innate immune system
+* Wiki Pathways: TYROBP Causal Network has 274 as well as Allograft Rejection, and Microglia Pathogen Phagocytosis
+
+4. Change g:profiler settings so that you limit the size of the returned genesets.  Make sure the returned genesets are between 5 and 200 genes in size.  Did that change the results? <br>
+*Yes they changed the results. The top results have changed as follows.
+* GO: Biological process: Response to interferon-gamma
+* Reactome: immunoregulatory interactions between a Lymphoid
+* Wiki Pathways: stayed the same (Allograft Rejection)
+
+5. Which of the 4 ovarian cancer expression subtypes do you think this list represents?
+According to this paper [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5373021/ Subtypes of Ovarian Cancer], it classifies the subtypes to be mesenchymal, immunoreactive, proliferative, and differentiated. From the return list, I can see that genes that are related to proliferation, such as positive regulation of mononuclear cell proliferation, T cell proliferation, as well as immune responses such as cellular response to interferon-gamma.
+
+6. Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967).  Is it found annotated in any of the pathways returned by g:profiler for our query?  What terms is it associated with in g:profiler?
+* I could not find TFEC in this gene set, perhaps because our query set is relatively small. 
