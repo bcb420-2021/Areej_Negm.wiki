@@ -8,11 +8,53 @@ Given the ranked list comparing mesenchymal and immunoreactive ovarian cancer su
 * minimum geneset size of 15
 * gene set permutation
 
-and answer the following questions in your journal:
-# Explain the reasons for using each of the above parameters.
-# What is the top gene set returned for the Mesenchymal sub type?  What is the top gene set returned for the Immunoreactive subtype? For each of the genesets answer the below questions:
-## What is its pvalue, ES, NES and FDR associated with it.
-## How many genes in its leading edge?
-## What is the top gene associated with this geneset.
+== Download Geneset from Bader Lab==
+<source lang='r'>
+gmt_url   <- "http://download.baderlab.org/EM_Genesets/current_release/Human/symbol/"
 
-'''Don't forget to update your journal with your results.'''
+filenames = getURL(gmt_url)
+tc = textConnection(filenames) 
+contents = readLines(tc) 
+close(tc)
+
+rx <- gregexpr("(?<=<a href=\")(.*.GOBP_AllPathways_no_GO_iea.*.)(.gmt)(?=\">)",
+              contents, 
+              perl = TRUE)
+gmt_file      <- unlist(regmatches(contents, rx))
+dest_gmt_file <- file.path("./data", gmt_file)
+download.file(paste(gmt_url, gmt_file, sep = ""),
+              destfile = dest_gmt_file)
+</source>
+
+Imported [https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk mesenchymal vs immuno rank file] and most recent geneset from Bader Lab. Installed [http://www.gsea-msigdb.org/gsea/downloads.jsp GSEA GUI] and ran GSEAPreranked with the following parameters:
+* Number of Permutations: 1000 (default)
+* Collapse/ Remap to gene symbols: No collapse
+* Chip platform: gsea/annotations_versioned/Human_HGNC_ID_MSigDB.v7.4.chip
+Basic Fields: 
+* Max size: 200
+* Min size: 15
+
+==GSEA Interpretation==
+# Explain the reasons for using each of the above parameters.
+* The geneset obtained from Bader Lab is frequently updated, so we get the most accurate annotation data for the genesets. The reason we need to set a max and min threshold for the size of the geneset is to ensure that we get more precise results and to filter out results that may be too broad to make significant assessments and conclusions.
+
+'''Top gene set for Mesenchymal subtype''': HALLMARK_EPITHELIAL_MESENCHYMAL_ 
+# Upregulated in class: (na_pos)
+# What is its p-value for:
+## Enrichment Score (ES): 0.8635254
+## Normalized Enrichment Score (NES): 2.5515714
+## FDR: 0.0
+# How many genes in its leading-edge? 145
+# Top gene associated with this geneset: FBN1
+
+'''Top gene set for Immunoreactive subtype''': HALLMARK_INTERFERON_ALPHA_RESPONSE 
+# Upregulated in class: (na_neg)
+# What is its p-value for:
+## Enrichment Score (ES): -0.85694104
+## Normalized Enrichment Score (NES): -2.8716278
+## FDR: 0.0
+# How many genes in its leading-edge? 79
+# Top gene associated with this geneset: PROCR
+
+== Conclusion== 
+This was a very useful tutorial for introducing GSEA which I will be using in Assignment 3.
