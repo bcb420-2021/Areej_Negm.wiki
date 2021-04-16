@@ -2,7 +2,7 @@ Hello, my name is Areej and I'm in my 4th year majoring in Bioinformatics :) <br
 
 ## Journal Entries
 [Journal](https://github.com/bcb420-2021/Areej_Negm/wiki/Journal)
-## Homework Assignments
+## Homework
 [Homework 1](https://github.com/bcb420-2021/Areej_Negm/wiki/Homework--1) <br>
 [Homework 2](https://github.com/bcb420-2021/Areej_Negm/wiki/Homework-2) <br>
 [Homework 3](https://github.com/bcb420-2021/Areej_Negm/wiki/Homework-3) <br>
