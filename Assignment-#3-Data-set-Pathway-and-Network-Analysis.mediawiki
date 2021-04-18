@@ -1,7 +1,11 @@
 Assignment 3 - Data set Pathway and Network Analysis
 
 ===Download Cytoscape===
-=== Review work done in Assignment 1 and 2===
+
+=== Introduction: Review work done in Assignment 1 and 2===
+Include a brief introduction section with a summary of the normalization and scoring done in the first two assignments. <br>
+Assume that the person reading the report has not read your assignment #1 or #2 report. <br>
+Including basic statistics from that analysis will be helpful. <br>
 
 ===Non-thresholded Gene set Enrichment Analysis ===
 
