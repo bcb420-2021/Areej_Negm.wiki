@@ -1,4 +1,4 @@
-Assignment 3 - Data set Pathway and Network Analysis
+Assignment 3 - Data set Pathway and Network Analysis <br>
 Link to [https://github.com/bcb420-2021/Areej_Negm/blob/main/A3_areejnegm.html A3]
 ===Download Cytoscape===
 Didn't take long, I found the tutorial on cytoscape.org very helpful, as they guided me step by step in ensuring I have all the required packages.
