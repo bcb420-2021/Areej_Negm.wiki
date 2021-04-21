@@ -10,6 +10,8 @@
 
 # Choose high-quality experiments ...
 
+The most difficult challenge for me at this stage of the course was to actually choose a dataset that was useful. I knew I wanted to do something with Covid, however there were not many studies out yet, and the ones that were on GEO didnt satisfy the requirments of having a minimum of 4 experiments and most of them did not supply raw counts. The only viable one I found was this one [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE157852 GSE157852], even though it didn't actually include gene data from human cells, and rather induced pluripotent stem cells of brain organoids, I thought it was interesting enough for me to take this one on.
+
 The experiments should be performed with biological replicates (the more the better). It also should be performed with mature experimental platforms, according to best-practice procedures; therefore we should choose recent experiments (not older than ten years). As above, contact me for special permission if you want to deviate from this requirement.
 
 == Apply Normalization == 
