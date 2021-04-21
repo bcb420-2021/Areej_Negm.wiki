@@ -1,5 +1,5 @@
 Assignment 3 - Data set Pathway and Network Analysis
-
+Link to [https://github.com/bcb420-2021/Areej_Negm/blob/main/A3_areejnegm.html A3]
 ===Download Cytoscape===
 Didn't take long, I found the tutorial on cytoscape.org very helpful, as they guided me step by step in ensuring I have all the required packages.
 === Introduction: Review work done in Assignment 1 and 2===
@@ -13,5 +13,7 @@ I realized that I had to tweak the way I did the differential expression analysi
 After figuring out that I had messed up my second assignment, I had to go back and fix it before I can start Non-threshold gene set enrichment analysis. After I did that, I computed ranks for all the genes by taking the -log_10 of the P-value and multiplying it by the sign FC values, and ranked the genes in descending order. I conducted a GSEAPreranked analysis on the GSEA desktop app.
 
 === Visualize your Gene set Enrichment Analysis in Cytoscape===
+It was a lot of fun fiddling around in cytoscape. What I realized after from the tutorial is that I had to install supplementary tools such as AutoAnnotate, Clustermaker and Enrichment Maps.
 
 ===  Interpretation and detailed view of results===
+I was pleased with my results especially since I had to re-do quite a bit, but it was worth it.
